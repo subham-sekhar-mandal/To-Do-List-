@@ -1,0 +1,81 @@
+/* General Page Styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #8E2DE2; /* Purple gradient */
+    background: linear-gradient(to right, #8E2DE2, #4A00E0);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+/* The White Card */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.2);
+    width: 350px;
+}
+
+#advice {
+    font-size: 13px;
+    color: #555;
+    background: #fdf2f2;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #ff4d4d;
+}
+
+.input-box {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 10px 0 0 10px;
+    outline: none;
+}
+
+button#add-btn {
+    padding: 12px 20px;
+    background: #4A00E0;
+    color: white;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+ul { list-style: none; padding: 0; }
+
+/* Individual Task Styling */
+li {
+    background: #f9f9f9;
+    margin-bottom: 8px;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.del-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
